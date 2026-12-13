@@ -1,0 +1,1518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sagor IT Farm - SEO Expert and Graphics Specialist. Boost your Google rankings and elevate your brand identity.">
+    <title>Sagor IT Farm | SEO Expert and Graphics Specialist</title>
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        :root {
+            --navy-dark: #051E54;
+            --navy-primary: #07286B;
+            --crimson-red: #EA1D46;
+            --crimson-hover: #C91438;
+            --sun-orange: #FF6B00;
+            --sun-cyan: #00B4D8;
+            --bg-light: #F4F7FB;
+            --text-dark: #0A2259;
+            --text-muted: #5A6782;
+            --white: #FFFFFF;
+            --border-light: #E2E8F0;
+            --shadow-card: 0 15px 40px rgba(7, 40, 107, 0.06);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-muted);
+            background-color: var(--white);
+            line-height: 1.65;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .brand-name {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--text-dark);
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Buttons */
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background-color: var(--crimson-red);
+            color: var(--white);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            padding: 14px 28px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 8px 20px rgba(234, 29, 70, 0.25);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--crimson-hover);
+            transform: translateY(-2px);
+        }
+
+        .section-tag {
+            display: inline-block;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+        }
+
+        .section-tag span {
+            color: var(--crimson-red);
+            margin-right: 4px;
+        }
+
+        /* ================= HEADER / NAVBAR ================= */
+        header {
+            background-color: var(--white);
+            padding: 12px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+        }
+
+        header.scrolled {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+            padding: 10px 0;
+        }
+
+        .nav-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        /* Sagor IT Farm Logo in Header */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo img {
+            height: 60px;
+            width: auto;
+            object-fit: contain;
+            display: block;
+        }
+
+        .logo-brand-info {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-name {
+            font-size: 20px;
+            color: var(--navy-dark);
+            letter-spacing: -0.4px;
+        }
+
+        .brand-name span {
+            color: var(--crimson-red);
+        }
+
+        .brand-sub {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-muted);
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 36px;
+        }
+
+        .nav-links a {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text-dark);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--crimson-red);
+        }
+
+        .mobile-toggle {
+            display: none;
+            font-size: 24px;
+            color: var(--text-dark);
+            cursor: pointer;
+        }
+
+        /* ================= HERO SECTION ================= */
+        .hero {
+            position: relative;
+            padding-top: 25px;
+            background-color: var(--white);
+            overflow: hidden;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.05fr 0.95fr;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--crimson-red);
+            background: rgba(234, 29, 70, 0.08);
+            padding: 6px 14px;
+            border-radius: 50px;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            letter-spacing: -1px;
+            margin-bottom: 14px;
+        }
+
+        .hero-role-title {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--crimson-red);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .hero p {
+            font-size: 16px;
+            max-width: 500px;
+            margin-bottom: 30px;
+        }
+
+        .hero-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 32px;
+            margin-top: 44px;
+            padding-bottom: 75px;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .meta-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background-color: var(--navy-primary);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+        }
+
+        .meta-text {
+            font-size: 13.5px;
+            line-height: 1.45;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        /* ================= HERO IMAGE WITH ROTATING SUN CIRCLE ================= */
+        .hero-image-box {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            align-self: end;
+            min-height: 490px;
+        }
+
+        /* Rotating Sunburst & Orbital Circle Behind Sagor Pic */
+        .sun-orbit-wrapper {
+            position: absolute;
+            top: 46%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 440px;
+            height: 440px;
+            z-index: 1;
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Glowing Sun Core */
+        .sun-glow-core {
+            position: absolute;
+            width: 310px;
+            height: 310px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 183, 3, 0.35) 0%, rgba(234, 29, 70, 0.16) 55%, rgba(255, 255, 255, 0) 75%);
+            animation: pulseSun 4s ease-in-out infinite;
+        }
+
+        /* Outer Rotating Sun Rays SVG */
+        .sun-rays-svg {
+            width: 100%;
+            height: 100%;
+            animation: spinClockwise 22s linear infinite;
+        }
+
+        /* Inner Counter-Rotating Dashed Ring */
+        .sun-inner-ring {
+            position: absolute;
+            width: 345px;
+            height: 345px;
+            border-radius: 50%;
+            border: 3px dashed rgba(234, 29, 70, 0.35);
+            animation: spinCounterClockwise 16s linear infinite;
+        }
+
+        @keyframes spinClockwise {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes spinCounterClockwise {
+            0% { transform: rotate(360deg); }
+            100% { transform: rotate(0deg); }
+        }
+
+        @keyframes pulseSun {
+            0%, 100% { transform: scale(1); opacity: 0.85; }
+            50% { transform: scale(1.08); opacity: 1; }
+        }
+
+        .hero-image-box img {
+            width: 100%;
+            max-width: 460px;
+            height: auto;
+            object-fit: contain;
+            display: block;
+            position: relative;
+            z-index: 3;
+            filter: drop-shadow(0 12px 24px rgba(5, 30, 84, 0.15));
+        }
+
+        /* Wave Divider */
+        .wave-bottom {
+            position: relative;
+            width: 100%;
+            line-height: 0;
+            margin-top: -45px;
+            z-index: 5;
+        }
+
+        .wave-bottom svg {
+            width: 100%;
+            height: 68px;
+            display: block;
+        }
+
+        /* ================= WHY CHOOSE US (NAVY BAND) ================= */
+        .why-choose {
+            background-color: var(--navy-primary);
+            color: var(--white);
+            padding: 50px 0 90px;
+            text-align: center;
+        }
+
+        .why-choose .section-tag {
+            color: rgba(255, 255, 255, 0.75);
+        }
+
+        .why-choose h2 {
+            color: var(--white);
+            font-size: 36px;
+            max-width: 680px;
+            margin: 0 auto 55px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            text-align: left;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 18px;
+        }
+
+        .feature-icon {
+            min-width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.12);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            margin-top: 4px;
+        }
+
+        .feature-item h3 {
+            color: var(--white);
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .feature-item p {
+            color: rgba(255, 255, 255, 0.75);
+            font-size: 14px;
+        }
+
+        /* ================= ABOUT SECTION ================= */
+        .about {
+            padding: 110px 0;
+            background-color: var(--white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 65px;
+        }
+
+        .about-images {
+            position: relative;
+            padding-bottom: 70px;
+        }
+
+        .about-img-main {
+            width: 78%;
+            height: 360px;
+            object-fit: cover;
+            border-radius: 14px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+        }
+
+        .about-img-sub {
+            width: 58%;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 14px;
+            border: 8px solid var(--white);
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            box-shadow: 0 20px 45px rgba(7, 40, 107, 0.14);
+        }
+
+        .about-content h2 {
+            font-size: 38px;
+            margin-bottom: 18px;
+        }
+
+        .about-content > p {
+            margin-bottom: 28px;
+            font-size: 15.5px;
+        }
+
+        .about-highlights {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding-bottom: 24px;
+            margin-bottom: 24px;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .highlight-box {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .highlight-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background-color: var(--navy-primary);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .highlight-box h4 {
+            font-size: 16px;
+            line-height: 1.3;
+        }
+
+        .check-list {
+            margin-bottom: 32px;
+        }
+
+        .check-list li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 15px;
+            color: var(--text-dark);
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        .check-list i {
+            color: var(--navy-primary);
+            font-size: 16px;
+        }
+
+        /* ================= SERVICES SECTION ================= */
+        .services {
+            padding: 100px 0;
+            background-color: var(--bg-light);
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 38px;
+            max-width: 560px;
+            margin: 0 auto 55px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 20px 20px 35px;
+            box-shadow: var(--shadow-card);
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .service-card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 24px;
+        }
+
+        .service-card h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            font-size: 14.5px;
+            margin-bottom: 20px;
+            padding: 0 10px;
+        }
+
+        .read-more {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--text-dark);
+            transition: var(--transition);
+        }
+
+        .read-more:hover {
+            color: var(--crimson-red);
+        }
+
+        /* ================= PORTFOLIO SECTION ================= */
+        .portfolio {
+            padding: 100px 0;
+            background-color: var(--white);
+        }
+
+        .portfolio-header {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            margin-bottom: 45px;
+        }
+
+        .portfolio-header h2 {
+            font-size: 38px;
+            max-width: 440px;
+        }
+
+        .portfolio-grid-top {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+
+        .portfolio-grid-bottom {
+            display: grid;
+            grid-template-columns: 1.35fr 1fr;
+            gap: 24px;
+        }
+
+        .portfolio-item {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            height: 290px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .portfolio-item:hover img {
+            transform: scale(1.06);
+        }
+
+        .portfolio-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(5, 30, 84, 0.88), transparent 60%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 24px;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+        }
+
+        .portfolio-overlay span {
+            color: var(--crimson-red);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .portfolio-overlay h4 {
+            color: var(--white);
+            font-size: 18px;
+            margin-top: 4px;
+        }
+
+        /* ================= TESTIMONIALS SECTION ================= */
+        .testimonials {
+            padding: 95px 0 110px;
+            background-color: var(--bg-light);
+            text-align: center;
+        }
+
+        .testimonials h2 {
+            font-size: 38px;
+            max-width: 500px;
+            margin: 0 auto 55px;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            text-align: left;
+        }
+
+        .testimonial-card {
+            background-color: var(--white);
+            padding: 36px 32px;
+            border-radius: 12px;
+            box-shadow: var(--shadow-card);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .stars {
+            color: var(--crimson-red);
+            font-size: 14px;
+            margin-bottom: 18px;
+            letter-spacing: 2px;
+        }
+
+        .testimonial-card p {
+            font-size: 15px;
+            margin-bottom: 26px;
+            color: var(--text-muted);
+        }
+
+        .client-info {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .client-info img {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .client-info h4 {
+            font-size: 16px;
+            margin-bottom: 2px;
+        }
+
+        .client-info span {
+            font-size: 13px;
+            color: var(--crimson-red);
+            font-weight: 600;
+        }
+
+        /* ================= CTA BANNER SECTION ================= */
+        .cta-section {
+            position: relative;
+            background: linear-gradient(rgba(5, 25, 65, 0.85), rgba(5, 20, 55, 0.9)),
+                        url('https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+            padding: 130px 0 110px;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .cta-wave-top {
+            position: absolute;
+            top: -1px;
+            left: 0;
+            width: 100%;
+            line-height: 0;
+        }
+
+        .cta-wave-top svg {
+            width: 100%;
+            height: 55px;
+            display: block;
+        }
+
+        .cta-badge-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            border: 1.5px solid rgba(255, 255, 255, 0.6);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            margin-bottom: 22px;
+        }
+
+        .cta-section h2 {
+            color: var(--white);
+            font-size: 42px;
+            max-width: 680px;
+            margin: 0 auto 30px;
+        }
+
+        /* ================= FOOTER ================= */
+        footer {
+            background-color: var(--navy-dark);
+            color: var(--white);
+            padding-top: 50px;
+        }
+
+        .footer-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 40px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        /* Sagor Logo in Footer */
+        .footer-logo {
+            background-color: var(--white);
+            padding: 8px 16px;
+            border-radius: 8px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-logo img {
+            height: 50px;
+            width: auto;
+            object-fit: contain;
+            display: block;
+        }
+
+        .footer-logo span {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 18px;
+            color: var(--navy-dark);
+        }
+
+        .footer-nav {
+            display: flex;
+            gap: 32px;
+        }
+
+        .footer-nav a {
+            font-size: 14.5px;
+            color: rgba(255, 255, 255, 0.85);
+            transition: var(--transition);
+        }
+
+        .footer-nav a:hover,
+        .footer-nav a.active {
+            color: var(--crimson-red);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 18px;
+        }
+
+        .social-links a {
+            color: var(--white);
+            font-size: 16px;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            color: var(--crimson-red);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding: 25px 0;
+            font-size: 13.5px;
+            color: rgba(255, 255, 255, 0.75);
+        }
+
+        /* Scroll To Top Button */
+        #scrollTopBtn {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            width: 38px;
+            height: 38px;
+            background-color: var(--crimson-red);
+            color: var(--white);
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            z-index: 999;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: var(--transition);
+        }
+
+        #scrollTopBtn:hover {
+            background-color: var(--crimson-hover);
+        }
+
+        /* ================= QUOTE MODAL ================= */
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(5, 30, 84, 0.7);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal-content {
+            background: var(--white);
+            padding: 36px;
+            border-radius: 12px;
+            max-width: 460px;
+            width: 100%;
+            position: relative;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 16px;
+            right: 20px;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--text-muted);
+        }
+
+        .modal-content h3 {
+            margin-bottom: 8px;
+            font-size: 24px;
+        }
+
+        .modal-content p {
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid var(--border-light);
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 14px;
+        }
+
+        /* ================= RESPONSIVE ================= */
+        @media (max-width: 992px) {
+            .hero-grid,
+            .about-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .hero-role-title {
+                justify-content: center;
+            }
+            .hero p {
+                margin: 0 auto 28px;
+            }
+            .hero-meta {
+                justify-content: center;
+                padding-bottom: 30px;
+            }
+            .features-grid,
+            .services-grid,
+            .testimonials-grid,
+            .portfolio-grid-top,
+            .portfolio-grid-bottom {
+                grid-template-columns: 1fr;
+            }
+            .portfolio-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+            }
+            .about-highlights {
+                text-align: left;
+            }
+            .sun-orbit-wrapper {
+                width: 340px;
+                height: 340px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 82px;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                flex-direction: column;
+                padding: 24px;
+                box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            }
+            .nav-links.open {
+                display: flex;
+            }
+            .mobile-toggle {
+                display: block;
+            }
+            .hero h1 {
+                font-size: 38px;
+            }
+            .footer-top {
+                flex-direction: column;
+                gap: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header id="header">
+        <div class="container nav-wrapper">
+            <!-- S.png in Header -->
+            <a href="#home" class="logo">
+                <img src="images/Sagor Logo.png" alt="Sagor IT Farm Logo">
+                <div class="logo-brand-info">
+                    <span class="brand-name">Sagor <span>IT Farm</span></span>
+                    <span class="brand-sub">SEO Expert &amp; Graphics Specialist</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <button class="btn-primary open-quote">Here Me</button>
+                <div class="mobile-toggle" id="mobileToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-star"></i> WELCOME TO SAGOR IT FARM
+                </div>
+                <h1>Sagor IT Farm</h1>
+                <div class="hero-role-title">
+                    <i class="fa-solid fa-award"></i> SEO Expert and Graphics Specialist
+                </div>
+                <p>Empowering businesses worldwide with high-ranking Search Engine Optimization strategies and eye-catching Graphic Design solutions that convert visitors into loyal clients.</p>
+                
+                <button class="btn-primary open-quote">
+                    Here Me <i class="fa-solid fa-circle-arrow-right"></i>
+                </button>
+
+                <div class="hero-meta">
+                    <div class="meta-item">
+                        <div class="meta-icon">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                        <div class="meta-text">
+                            Mon-Fri (9am-6pm)<br>
+                            Sat-Sun (10am-2pm)
+                        </div>
+                    </div>
+                    <div class="meta-item">
+                        <div class="meta-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div class="meta-text">
+                            Singup Us +880<br>
+                            01738-347564
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sagor Pic.png with Rotating Sun Circle Background -->
+            <div class="hero-image-box">
+                <div class="sun-orbit-wrapper">
+                    <div class="sun-glow-core"></div>
+                    <div class="sun-inner-ring"></div>
+                    <!-- Rotating Sunburst SVG -->
+                    <svg class="sun-rays-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="sunGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FF7B00" stop-opacity="0.75"/>
+                                <stop offset="50%" stop-color="#EA1D46" stop-opacity="0.65"/>
+                                <stop offset="100%" stop-color="#00B4D8" stop-opacity="0.75"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Outer Sun Orbit Circle -->
+                        <circle cx="200" cy="200" r="182" fill="none" stroke="url(#sunGrad)" stroke-width="2.5" stroke-dasharray="14 10" />
+                        <!-- Sun Rays Around the Circle -->
+                        <g stroke="url(#sunGrad)" stroke-width="4" stroke-linecap="round">
+                            <line x1="200" y1="6" x2="200" y2="26" />
+                            <line x1="200" y1="374" x2="200" y2="394" />
+                            <line x1="6" y1="200" x2="26" y2="200" />
+                            <line x1="374" y1="200" x2="394" y2="200" />
+                            <line x1="63" y1="63" x2="78" y2="78" />
+                            <line x1="322" y1="322" x2="337" y2="337" />
+                            <line x1="337" y1="63" x2="322" y2="78" />
+                            <line x1="78" y1="322" x2="63" y2="337" />
+                            <line x1="125" y1="20" x2="133" y2="38" />
+                            <line x1="267" y1="362" x2="275" y2="380" />
+                            <line x1="275" y1="20" x2="267" y2="38" />
+                            <line x1="133" y1="362" x2="125" y2="380" />
+                            <line x1="20" y1="125" x2="38" y2="133" />
+                            <line x1="362" y1="267" x2="380" y2="275" />
+                            <line x1="380" y1="125" x2="362" y2="133" />
+                            <line x1="38" y1="267" x2="20" y2="275" />
+                        </g>
+                        <!-- Orbiting Sun Dots -->
+                        <circle cx="200" cy="18" r="6" fill="#FF7B00"/>
+                        <circle cx="382" cy="200" r="6" fill="#EA1D46"/>
+                        <circle cx="200" cy="382" r="6" fill="#00B4D8"/>
+                        <circle cx="18" cy="200" r="6" fill="#FF7B00"/>
+                    </svg>
+                </div>
+
+                <!-- Your Transparent Cutout Picture -->
+                <img src="images/Sagor Pic.png" alt="Sagor - SEO Expert and Graphics Specialist">
+            </div>
+        </div>
+
+        <!-- Wave Divider into Navy Section -->
+        <div class="wave-bottom">
+            <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+                <path fill="#07286B" d="M0,45 C360,85 720,0 1080,35 C1260,52 1380,45 1440,35 L1440,80 L0,80 Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ================= WHY CHOOSE US ================= -->
+    <section class="why-choose">
+        <div class="container">
+            <span class="section-tag"><span>//</span> WHY CHOOSE SAGOR IT FARM</span>
+            <h2>We Offer Top-Tier SEO &amp; Creative Graphic Design Services</h2>
+
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <div>
+                        <h3>Result-Driven SEO</h3>
+                        <p>Data-backed keyword research, technical optimization, and authority link building for #1 Google rankings.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <div>
+                        <h3>Creative Visuals</h3>
+                        <p>Unique logos, brand identity kits, and social media graphics crafted with precision in Adobe Suite &amp; Figma.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div>
+                        <h3>Guaranteed Satisfaction</h3>
+                        <p>Transparent analytics reports, fast turnaround times, and dedicated support for your business growth.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="about" id="about">
+        <div class="container about-grid">
+            <div class="about-images">
+                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80" alt="Sagor IT Farm SEO & Design Studio" class="about-img-main">
+                <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=600&q=80" alt="Digital Growth & Analytics" class="about-img-sub">
+            </div>
+
+            <div class="about-content">
+                <span class="section-tag"><span>//</span> ABOUT SAGOR IT FARM</span>
+                <h2>Discover Our Passion for Search &amp; Visual Excellence</h2>
+                <p>At <strong>Sagor IT Farm</strong>, we combine technical SEO mastery with creative graphic design—helping brands climb search engine rankings while captivating audiences with standout visuals.</p>
+
+                <div class="about-highlights">
+                    <div class="highlight-box">
+                        <div class="highlight-icon">
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                        </div>
+                        <h4>SEO Expert &amp;<br>Strategist</h4>
+                    </div>
+                    <div class="highlight-box">
+                        <div class="highlight-icon">
+                            <i class="fa-solid fa-pen-nib"></i>
+                        </div>
+                        <h4>Graphics<br>Specialist</h4>
+                    </div>
+                </div>
+
+                <ul class="check-list">
+                    <li><i class="fa-solid fa-circle-check"></i> Delivering precision and ROI in every project</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Your brand visibility is our top priority</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Ensuring lasting rankings and timeless design</li>
+                </ul>
+
+                <a href="#services" class="btn-primary">Know More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SERVICES SECTION ================= -->
+    <section class="services" id="services">
+        <div class="container">
+            <span class="section-tag"><span>//</span> OUR SERVICES</span>
+            <h2>Transformative Digital Services Tailored to Your Needs</h2>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Complete Website SEO">
+                    <h3>Complete Website SEO</h3>
+                    <p>On-page, off-page, and technical SEO audits designed to boost organic traffic and dominate search engines.</p>
+                    <a href="#contact" class="read-more">Read More <i class="fa-solid fa-circle-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=600&q=80" alt="Logo and Brand Identity Design">
+                    <h3>Brand &amp; Logo Design</h3>
+                    <p>Memorable logos, brand style guides, and visual identities that build instant trust and recognition.</p>
+                    <a href="#contact" class="read-more">Read More <i class="fa-solid fa-circle-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=600&q=80" alt="Social Media & Ad Creatives">
+                    <h3>Social &amp; Ad Graphics</h3>
+                    <p>High-converting social media posts, ad banners, thumbnails, and print materials tailored to your audience.</p>
+                    <a href="#contact" class="read-more">Read More <i class="fa-solid fa-circle-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <button class="btn-primary open-quote">View All Services</button>
+        </div>
+    </section>
+
+    <!-- ================= PORTFOLIO SECTION ================= -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="portfolio-header">
+                <div>
+                    <span class="section-tag"><span>//</span> RECENT WORK</span>
+                    <h2>Transformation We Bring to Your Brand.</h2>
+                </div>
+                <a href="#contact" class="btn-primary">View All Projects</a>
+            </div>
+
+            <div class="portfolio-grid-top">
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="SEO Traffic Growth Case Study">
+                    <div class="portfolio-overlay">
+                        <span>SEO Ranking</span>
+                        <h4>+320% Organic Search Traffic</h4>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1634942537034-2531766767d1?auto=format&fit=crop&w=600&q=80" alt="Brand Identity Design">
+                    <div class="portfolio-overlay">
+                        <span>Graphic Design</span>
+                        <h4>Modern Brand Identity &amp; Logo</h4>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=600&q=80" alt="UI and Visual Assets">
+                    <div class="portfolio-overlay">
+                        <span>UI / Visuals</span>
+                        <h4>High-Converting Web Banners</h4>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-grid-bottom">
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80" alt="Google Top 3 Ranking">
+                    <div class="portfolio-overlay">
+                        <span>Google SERP</span>
+                        <h4>#1 Page Ranking for Competitive Keywords</h4>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=600&q=80" alt="Packaging & Print Design">
+                    <div class="portfolio-overlay">
+                        <span>Print &amp; Packaging</span>
+                        <h4>Custom Product Packaging Mockups</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS SECTION ================= -->
+    <section class="testimonials">
+        <div class="container">
+            <span class="section-tag"><span>//</span> TESTIMONIALS</span>
+            <h2>Hear from our Satisfied Customers</h2>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p>"Sagor IT Farm was outstanding from start to finish. They helped us rank our key pages on Google and redesigned our brand graphics flawlessly. Truly a top-notch service!"</p>
+                    </div>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Jane Head">
+                        <div>
+                            <h4>Jane Head</h4>
+                            <span>Pakistan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p>"We were amazed at the professionalism and efficiency of Sagor. He completed our entire website SEO audit and social media kit within the timeline promised."</p>
+                    </div>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Mark Wood">
+                        <div>
+                            <h4>Mark Wood</h4>
+                            <span>USA California</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p>"Excellent service and beautiful results! Sagor is courteous, creative, and highly skilled. Our organic leads doubled after his SEO &amp; graphic makeover."</p>
+                    </div>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80" alt="Tom Henry">
+                        <div>
+                            <h4>Tom Henry</h4>
+                            <span>Canada</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CTA BANNER SECTION ================= -->
+    <section class="cta-section" id="contact">
+        <div class="cta-wave-top">
+            <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+                <path fill="#F4F7FB" d="M0,0 L1440,0 L1440,35 C1080,75 720,5 360,45 C180,62 60,48 0,35 Z"></path>
+            </svg>
+        </div>
+
+        <div class="container">
+            <div class="images/Sagor Logo.png"
+            ">
+                <i class="
+                "></i>
+            </div>
+            <h2>Ready to Transform your Brand with Sagor IT Farm?</h2>
+            <button class="btn-primary open-quote">
+                Get a Free Quote <i class="fa-solid fa-circle-arrow-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <!-- Sagor Logo in Footer -->
+                <a href="#home" class="footer-logo">
+                    <img src="images/Sagor Logo.png" alt="Sagor IT Farm Logo">
+                    <span>Sagor IT Farm</span>
+                </a>
+
+                <div class="footer-nav">
+                    <a href="#home" class="active">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#contact">Sagor It Firm</a>
+                    <a href="#signup">signUp</a>
+                    <a href="#testimonials">Testimonials</a>
+
+                </div>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/sagor.akka" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                
+                    <a href="https://www.linkedin.com/feed/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="X Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; Copyright 2026 Sagor IT Farm | SEO Expert and Graphics Specialist
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" title="Back to Top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- ================= FREE QUOTE MODAL ================= -->
+    <div class="modal" id="quoteModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h3>Get a Free Quote - Sagor IT Farm</h3>
+            <p>Tell us about your SEO or Graphic Design project, and we will get back to you within 24 hours.</p>
+            <form id="quoteForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Full Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email Address" required>
+                </div>
+                <div class="form-group">
+                    <select required>
+                        <option value="">Select Service Needed</option>
+                        <option value="seo">Complete Website SEO</option>
+                        <option value="branding">Logo &amp; Brand Identity Design</option>
+                        <option value="social">Social Media &amp; Ad Creatives</option>
+                        <option value="combo">SEO + Graphic Design Package</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea rows="3" placeholder="Project Details or Website URL..." required></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+                    Submit Request
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script>
+        const header = document.getElementById('header');
+        const scrollTopBtn = document.getElementById('scrollTopBtn');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 60) {
+                header.classList.add('scrolled');
+                scrollTopBtn.style.display = 'flex';
+            } else {
+                header.classList.remove('scrolled');
+                scrollTopBtn.style.display = 'none';
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        mobileToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('open');
+        });
+
+        const modal = document.getElementById('quoteModal');
+        const openBtns = document.querySelectorAll('.open-quote');
+        const closeModal = document.getElementById('closeModal');
+        const quoteForm = document.getElementById('quoteForm');
+
+        openBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                modal.style.display = 'flex';
+            });
+        });
+
+        closeModal.addEventListener('click', () => {
+            modal.style.display = 'none';
+        });
+
+        window.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+
+        quoteForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you! Your request has been sent to Sagor IT Farm.');
+            quoteForm.reset();
+            modal.style.display = 'none';
+        });
+    </script>
+</body>
+</html>
